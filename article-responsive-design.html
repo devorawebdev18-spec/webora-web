@@ -291,6 +291,54 @@ footer{background:#0A1424;color:#93AAC6;padding:56px 0 26px;font-size:14.5px}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.intro{display:none}.hero *{animation:none!important}.hero .eyebrow,.hero h1,.hero .lead,.hero-cta,.hero-chips,.hero-visual{animation:none}}
 
+/* planlic-style additions */
+.hero{background-image:radial-gradient(ellipse 60% 70% at 18% 40%,rgba(47,111,228,.38),transparent 70%),linear-gradient(115deg,transparent 30%,rgba(140,190,255,.07) 45%,transparent 46%),var(--hero-bg,none)}
+.welcome{background:var(--navy2);color:#fff;padding:84px 0}
+.wl{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.wl .tag{color:var(--sky);font-weight:800;font-size:14.5px;display:block;margin-bottom:12px}
+.wl h2{font-size:clamp(24px,3vw,36px);font-weight:900;line-height:1.5;margin-bottom:16px}
+.wl p{color:#C4D4E8;font-size:16.5px;margin-bottom:22px}
+.wl ul{list-style:none;display:grid;gap:12px;margin-bottom:28px}
+.wl li{display:flex;gap:12px;align-items:center;font-weight:700;color:#F1DDB1;font-size:17px}
+.wl li svg{width:22px;height:22px;color:#fff;flex:none}
+.wl-img{width:min(380px,100%);aspect-ratio:1;border-radius:50%;overflow:hidden;margin:0 auto;border:6px solid rgba(140,190,255,.25);box-shadow:0 30px 70px -20px rgba(47,111,228,.5)}
+.wl-img img{width:100%;height:100%;object-fit:cover;object-position:top}
+.edge{background:#F7FAFD;border:1px solid var(--line);border-radius:var(--r);padding:26px;border-inline-start:5px solid var(--navy);transition:.25s}
+.edge:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(11,28,50,.25)}
+.edge h3{font-size:19px;font-weight:900;margin-bottom:8px}
+.edge p{color:var(--muted);font-size:15.5px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.dual .card{padding:34px}
+.dual h3{font-size:22px;font-weight:900;margin-bottom:8px}
+.dual .sub{color:var(--muted);margin-bottom:16px}
+.dual .btn{margin-top:18px}
+.consult{background:linear-gradient(180deg,#0F1D31,#0B1626);color:#fff;padding:84px 0}
+.cs{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.cs h2{font-size:clamp(24px,3vw,36px);font-weight:900;line-height:1.5;margin-bottom:14px}
+.cs .tag{color:var(--sky);font-weight:800;display:block;margin-bottom:10px}
+.cs ul{list-style:none;display:grid;gap:12px;margin-top:18px}
+.cs li{display:flex;gap:10px;align-items:center;color:#D7E3F2;font-weight:600}
+.cs li svg{width:20px;height:20px;color:#5EE2A0;flex:none}
+.cs-form{background:#fff;color:var(--ink);border-radius:22px;padding:30px;display:grid;gap:14px}
+.cs-form h3{font-size:20px;font-weight:900}
+.cs-form input,.cs-form select{font:inherit;padding:13px 14px;border:1px solid var(--line);border-radius:12px;width:100%;background:#fff}
+.cs-form .btn{width:100%}
+nav.main .dd{position:relative}
+nav.main .dd>a::before{content:"";display:inline-block;width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin-inline-end:8px;position:relative;top:-3px}
+nav.main .dd-m{position:absolute;top:100%;right:0;min-width:200px;background:#13243d;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:8px;display:none;flex-direction:column;box-shadow:0 20px 40px -10px rgba(0,0,0,.5)}
+nav.main .dd:hover .dd-m{display:flex}
+nav.main .dd-m a{padding:10px 12px;border-radius:8px;white-space:nowrap}
+nav.main .dd-m a:hover{background:rgba(140,190,255,.12)}
+nav.main .dd-m a::after{display:none}
+nav.main a.cur{background:rgba(140,190,255,.14);border-radius:999px;padding:6px 14px;color:var(--sky)}
+.ft{grid-template-columns:1.4fr 1fr 1fr 1fr!important}
+.ft-top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:42px 0 26px;border-bottom:1px solid rgba(255,255,255,.1);flex-wrap:wrap}
+.ft-top h4{font-size:clamp(22px,3vw,30px);font-weight:900;color:#fff}
+.legal{display:flex;gap:18px;font-size:14px;color:#9DB2CC}
+@media(max-width:980px){.wl,.cs,.g2{grid-template-columns:1fr}.g4{grid-template-columns:repeat(2,1fr)}.ft{grid-template-columns:1fr 1fr!important}}
+@media(max-width:560px){.g4{grid-template-columns:1fr}.ft{grid-template-columns:1fr!important}.welcome,.consult{padding:56px 0}}
+
 .page-hero{background:linear-gradient(180deg,#0F1D31,#0C1A2E);color:#fff;padding:54px 0 46px;text-align:center}
 .page-hero .tag{color:var(--sky);font-weight:800;font-size:14.5px;display:block;margin-bottom:8px}
 .page-hero h1{font-size:clamp(24px,3.4vw,40px);font-weight:900;line-height:1.4;max-width:860px;margin:0 auto}
@@ -317,7 +365,9 @@ footer{background:#0A1424;color:#93AAC6;padding:56px 0 26px;font-size:14.5px}
     <div class="hd">
       <a class="logo-chip" href="index.html" aria-label="ويبورا ويب"><img src="images/logo.png" alt="WEBORA-WEB"></a>
       <nav class="main">
-        <a href="index.html#services">خدماتنا</a>
+        <a class="cur" href="index.html">الرئيسية</a>
+        <div class="dd"><a href="index.html#compare">من نحن</a><div class="dd-m"><a href="index.html#welcome">مرحباً بكم</a><a href="index.html#process">طريقة الشغل</a><a href="index.html#reviews">آراء العملاء</a></div></div>
+        <div class="dd"><a href="index.html#services">خدماتنا</a><div class="dd-m"><a href="index.html#services">تصميم وتطوير المواقع</a><a href="index.html#services">إدارة إعلانات جوجل</a><a href="index.html#behind">كواليس الشغل</a></div></div>
         <a href="index.html#results">نتائج</a>
         <a href="index.html#work">أعمالنا</a>
         <a href="index.html#process">طريقة الشغل</a>
@@ -381,22 +431,14 @@ footer{background:#0A1424;color:#93AAC6;padding:56px 0 26px;font-size:14.5px}
 <a class="art-card" data-cat="تصميم مواقع" href="article-website-design-principles.html"><img src="images/articles/seo-principles.jpg" alt="8 مبادئ لتصميم موقع احترافي يحوّل الزائر إلى عميل" loading="lazy"><span class="art-tag">تصميم مواقع</span><h3>8 مبادئ لتصميم موقع احترافي يحوّل الزائر إلى عميل</h3><p>مبادئ عملية لتصميم موقع واضح وسريع ومناسب للجوال: التسلسل، الألوان، الأزرار، الصور، والمحتوى.</p><span class="art-more">اقرأ المقال ←</span></a>
 <a class="art-card" data-cat="تصميم مواقع" href="article-landing-pages.html"><img src="images/articles/landing.jpg" alt="صفحة الهبوط: متى تكفي وكيف تصممها لتجيب نتائج؟" loading="lazy"><span class="art-tag">تصميم مواقع</span><h3>صفحة الهبوط: متى تكفي وكيف تصممها لتجيب نتائج؟</h3><p>الفرق بين صفحة الهبوط والموقع الكامل، ومتى تكفي صفحة واحدة، وعناصر صفحة الهبوط التي تحوّل الزائر إلى عميل.</p><span class="art-more">اقرأ المقال ←</span></a></div></div></section><footer>
   <div class="wrap">
-    <div class="ft">
+    <div class="ft-top"><h4>لنتحدث عن مشروعك</h4><a class="btn btn-primary" href="https://wa.me/201289129720?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D9%86%D8%A7%D9%82%D8%B4%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A%20%D9%85%D8%B9%D9%83%D9%85" target="_blank" rel="noopener">تواصل عبر واتساب</a></div>
+    <div class="ft" style="padding-top:34px">
       <div>
         <div class="logo-chip"><img src="images/logo.png" alt="WEBORA-WEB"></div>
         <p>ويبورا ويب — تصميم وتطوير مواقع وإدارة إعلانات جوجل لعملاء في مصر والسعودية وجميع دول الخليج.</p>
       </div>
-      <div>
-        <h5>روابط سريعة</h5>
-        <ul>
-          <li><a href="index.html#services">خدماتنا</a></li>
-          <li><a href="index.html#work">أعمالنا</a></li>
-          <li><a href="index.html#process">طريقة الشغل</a></li>
-          <li><a href="blog.html">المدونة</a></li>
-          <li>
-        <a href="index.html#faq">أسئلة شائعة</a></li>
-        </ul>
-      </div>
+      <div><h5>تعرّف علينا</h5><ul><li><a href="index.html#welcome">من نحن</a></li><li><a href="index.html#work">أعمالنا</a></li><li><a href="blog.html">المدونة</a></li><li><a href="index.html#faq">أسئلة شائعة</a></li></ul></div>
+      <div><h5>خدماتنا</h5><ul><li><a href="index.html#services">تصميم المواقع</a></li><li><a href="index.html#services">إدارة إعلانات جوجل</a></li><li><a href="index.html#offers">باقات التعاون</a></li><li><a href="index.html#process">طريقة الشغل</a></li></ul></div>
       <div>
         <h5>تواصل معنا</h5>
         <ul>
