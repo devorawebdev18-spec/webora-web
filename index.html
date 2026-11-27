@@ -220,9 +220,9 @@ footer{background:#0A1424;color:#93AAC6;padding:56px 0 26px;font-size:14.5px}
 }
 
 /* reviews */
-.rv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.rvi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0;overflow:hidden;cursor:zoom-in;transition:.25s;display:block}
-.rvi img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/10;display:block}
+.rv-grid{columns:4;column-gap:18px}
+.rvi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0;overflow:hidden;cursor:zoom-in;transition:.25s;display:block;margin:0 0 18px;break-inside:avoid;width:100%}
+.rvi img{width:100%;height:auto;display:block}
 .rvi:hover{box-shadow:0 16px 34px -18px rgba(11,28,50,.3);transform:translateY(-3px);border-color:#D3E1F4}
 .lb{position:fixed;inset:0;background:rgba(6,14,26,.92);display:none;align-items:center;justify-content:center;z-index:200;padding:24px}
 .lb.open{display:flex}
@@ -233,17 +233,17 @@ footer{background:#0A1424;color:#93AAC6;padding:56px 0 26px;font-size:14.5px}
 .tk-head{text-align:center;margin-bottom:22px}
 .tk-head .tag{color:var(--sky);font-weight:800;font-size:14.5px;letter-spacing:.5px;display:block;margin-bottom:8px}
 .tk-head h2{font-size:clamp(22px,2.6vw,32px);font-weight:900}
-.tk-row{display:flex;overflow:hidden;user-select:none;margin-top:14px;
+.tk-row{display:flex;overflow:hidden;user-select:none;margin-top:14px;direction:ltr;
   -webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);
   mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
-.tk-track{display:flex;gap:14px;padding-left:14px;flex:none;min-width:100%;animation:tk 42s linear infinite}
-.tk-row.rev .tk-track{animation-direction:reverse;animation-duration:52s}
+.tk-track{display:flex;gap:14px;padding-left:14px;flex:none;width:max-content;animation:tk 55s linear infinite}
+.tk-row.rev .tk-track{animation-direction:reverse;animation-duration:70s}
 .tk-chip{flex:none;background:rgba(140,190,255,.12);border:1px solid rgba(140,190,255,.26);color:#E7F0FB;border-radius:999px;padding:10px 20px;font-weight:700;font-size:15px;white-space:nowrap}
-@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .subh{font-size:clamp(19px,2.2vw,24px);font-weight:900;text-align:center;margin:0 0 18px}
 @media(prefers-reduced-motion:reduce){.tk-track{animation:none}}
-@media(max-width:980px){.rv-grid{grid-template-columns:repeat(2,1fr)}.tk-sec{padding:46px 0}}
-@media(max-width:560px){.rv-grid{grid-template-columns:1fr}.tk-chip{font-size:13.5px;padding:8px 15px}.tk-track{gap:10px;padding-left:10px}}
+@media(max-width:980px){.rv-grid{columns:2}.tk-sec{padding:46px 0}}
+@media(max-width:560px){.rv-grid{columns:1}.tk-chip{font-size:13.5px;padding:8px 15px}.tk-track{gap:10px;padding-left:10px}}
 </style>
 </head>
 <body>
@@ -476,8 +476,8 @@ footer{background:#0A1424;color:#93AAC6;padding:56px 0 26px;font-size:14.5px}
       <h2>احنا بنشتغل بكذا وكذا</h2>
     </div>
   </div>
-  <div class="tk-row"><div class="tk-track"><span class="tk-chip">تصميم مواقع</span><span class="tk-chip">تطوير مواقع</span><span class="tk-chip">Google Ads</span><span class="tk-chip">SEO</span><span class="tk-chip">Google Search Console</span><span class="tk-chip">Performance Max</span><span class="tk-chip">صفحات هبوط</span><span class="tk-chip">تتبع التحويلات</span><span class="tk-chip">تصميم متجاوب</span><span class="tk-chip">سرعة الموقع</span><span class="tk-chip">HTML5</span><span class="tk-chip">CSS3</span><span class="tk-chip">JavaScript</span></div><div class="tk-track" aria-hidden="true"><span class="tk-chip">تصميم مواقع</span><span class="tk-chip">تطوير مواقع</span><span class="tk-chip">Google Ads</span><span class="tk-chip">SEO</span><span class="tk-chip">Google Search Console</span><span class="tk-chip">Performance Max</span><span class="tk-chip">صفحات هبوط</span><span class="tk-chip">تتبع التحويلات</span><span class="tk-chip">تصميم متجاوب</span><span class="tk-chip">سرعة الموقع</span><span class="tk-chip">HTML5</span><span class="tk-chip">CSS3</span><span class="tk-chip">JavaScript</span></div></div>
-  <div class="tk-row rev"><div class="tk-track"><span class="tk-chip">حملات جوجل</span><span class="tk-chip">إدارة ميزانية الإعلان</span><span class="tk-chip">استهداف المدن</span><span class="tk-chip">كلمات مفتاحية</span><span class="tk-chip">إعلانات البحث</span><span class="tk-chip">تحسين معدل التحويل</span><span class="tk-chip">مواقع تعريفية</span><span class="tk-chip">صفحات هبوط</span><span class="tk-chip">برمجة مخصصة</span><span class="tk-chip">متوافق مع الموبايل</span></div><div class="tk-track" aria-hidden="true"><span class="tk-chip">حملات جوجل</span><span class="tk-chip">إدارة ميزانية الإعلان</span><span class="tk-chip">استهداف المدن</span><span class="tk-chip">كلمات مفتاحية</span><span class="tk-chip">إعلانات البحث</span><span class="tk-chip">تحسين معدل التحويل</span><span class="tk-chip">مواقع تعريفية</span><span class="tk-chip">صفحات هبوط</span><span class="tk-chip">برمجة مخصصة</span><span class="tk-chip">متوافق مع الموبايل</span></div></div>
+  <div class="tk-row"><div class="tk-track"><span class="tk-chip">تصميم مواقع</span><span class="tk-chip">تطوير مواقع</span><span class="tk-chip">Google Ads</span><span class="tk-chip">SEO</span><span class="tk-chip">Google Search Console</span><span class="tk-chip">Performance Max</span><span class="tk-chip">صفحات هبوط</span><span class="tk-chip">تتبع التحويلات</span><span class="tk-chip">تصميم متجاوب</span><span class="tk-chip">سرعة الموقع</span><span class="tk-chip">HTML5</span><span class="tk-chip">CSS3</span><span class="tk-chip">JavaScript</span><span class="tk-chip">تصميم مواقع</span><span class="tk-chip">تطوير مواقع</span><span class="tk-chip">Google Ads</span><span class="tk-chip">SEO</span><span class="tk-chip">Google Search Console</span><span class="tk-chip">Performance Max</span><span class="tk-chip">صفحات هبوط</span><span class="tk-chip">تتبع التحويلات</span><span class="tk-chip">تصميم متجاوب</span><span class="tk-chip">سرعة الموقع</span><span class="tk-chip">HTML5</span><span class="tk-chip">CSS3</span><span class="tk-chip">JavaScript</span></div></div>
+  <div class="tk-row rev"><div class="tk-track"><span class="tk-chip">حملات جوجل</span><span class="tk-chip">إدارة ميزانية الإعلان</span><span class="tk-chip">استهداف المدن</span><span class="tk-chip">كلمات مفتاحية</span><span class="tk-chip">إعلانات البحث</span><span class="tk-chip">تحسين معدل التحويل</span><span class="tk-chip">مواقع تعريفية</span><span class="tk-chip">صفحات هبوط</span><span class="tk-chip">برمجة مخصصة</span><span class="tk-chip">متوافق مع الموبايل</span><span class="tk-chip">حملات جوجل</span><span class="tk-chip">إدارة ميزانية الإعلان</span><span class="tk-chip">استهداف المدن</span><span class="tk-chip">كلمات مفتاحية</span><span class="tk-chip">إعلانات البحث</span><span class="tk-chip">تحسين معدل التحويل</span><span class="tk-chip">مواقع تعريفية</span><span class="tk-chip">صفحات هبوط</span><span class="tk-chip">برمجة مخصصة</span><span class="tk-chip">متوافق مع الموبايل</span></div></div>
 </section>
 
 <section class="process" id="process">
