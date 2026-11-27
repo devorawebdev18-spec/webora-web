@@ -72,7 +72,7 @@ nav.main a:hover::after{transform:scaleX(1)}
 .bar i:nth-child(1){background:#ff6058}.bar i:nth-child(2){background:#ffbd2e}.bar i:nth-child(3){background:#28c840}
 .bar .url{margin-right:auto;background:#0d1c31;color:#8ea6c4;font-size:11.5px;padding:4px 12px;border-radius:6px;direction:ltr}
 .browser img{width:100%;height:auto}
-.float-card{position:absolute;background:#fff;color:var(--ink);border-radius:14px;padding:12px 16px;box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:13px;font-weight:700;display:flex;align-items:center;gap:10px}
+.float-card{position:absolute;background:#fff;color:var(--ink);border-radius:14px;padding:12px 16px;box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:13px;font-weight:700;display:flex;align-items:center;gap:10px;max-width:calc(100% - 16px)}
 .float-card .ic{width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex:none}
 .fc-ads{bottom:-18px;right:-14px}
 .fc-ads .ic{background:#E8F1FF;color:var(--blue)}
@@ -80,6 +80,8 @@ nav.main a:hover::after{transform:scaleX(1)}
 .fc-ads small{color:var(--muted);font-weight:600;font-size:12px}
 .fc-speed{top:-16px;left:-10px}
 .fc-speed .ic{background:#E6F7EC;color:#1a9c4b}
+.fc-speed b{display:block;font-size:15px;line-height:1.5}
+.fc-speed small{display:block;color:var(--muted);font-weight:600;font-size:12px;line-height:1.5}
 
 .stats{background:var(--sky);color:var(--ink)}
 .stats-in{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:26px 0}
@@ -308,7 +310,7 @@ footer{background:#0A1424;color:#93AAC6;padding:56px 0 26px;font-size:14.5px}
       </div>
       <div class="float-card fc-speed">
         <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z"/></svg></span>
-        <div><b>سرعة وتجاوب</b><small>على الموبايل والكمبيوتر</small></div>
+        <div><b>سرعة وتجاوب</b> <small>على الموبايل والكمبيوتر</small></div>
       </div>
     </div>
   </div>
