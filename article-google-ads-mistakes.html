@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7 أخطاء شائعة في حملات Google Ads وكيف تتجنبها | ويبورا ويب</title>
+<meta name="description" content="أخطاء متكررة تُضيّع ميزانية إعلاناتك على Google: استهداف واسع، كلمات سلبية، صفحة هبوط ضعيفة، تتبع ناقص، وغيرها.">
+<meta property="og:title" content="7 أخطاء شائعة في حملات Google Ads وكيف تتجنبها | ويبورا ويب">
+<meta property="og:description" content="أخطاء متكررة تُضيّع ميزانية إعلاناتك على Google: استهداف واسع، كلمات سلبية، صفحة هبوط ضعيفة، تتبع ناقص، وغيرها.">
+<meta property="og:image" content="images/articles/ads-1.jpg">
+<link rel="icon" href="images/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0F1D31; --navy2:#0B1626; --ink:#0B1C32; --blue:#2F6FE4;
+  --sky:#8CBEFF; --sky2:#DCEBFF; --bg:#F7FAFD; --line:#E3EAF3;
+  --muted:#5A6B80; --white:#fff; --r:18px; --max:1180px;
+}
+html{scroll-behavior:smooth}
+body{overflow-x:clip;max-width:100%}
+body{font-family:'Tajawal','Cairo','Segoe UI',Tahoma,sans-serif;background:var(--white);color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:14px 28px;font-weight:800;font-size:16px;border:1px solid transparent;transition:.2s;cursor:pointer;font-family:inherit}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-primary{background:var(--sky);color:var(--ink)}
+.btn-primary:hover{background:#a5cdff;transform:translateY(-2px)}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:#2560cc;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.34)}
+.btn-ghost:hover{background:rgba(255,255,255,.09);transform:translateY(-2px)}
+
+header{position:sticky;top:0;z-index:60;background:rgba(15,29,49,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 0}
+.logo-chip{background:#fff;border-radius:12px;padding:6px 14px;display:flex;align-items:center;height:52px}
+.logo-chip img{height:36px;width:auto}
+nav.main{display:flex;gap:26px;align-items:center}
+nav.main a{color:#D7E3F2;font-weight:600;font-size:15.5px;position:relative;padding:6px 0}
+nav.main a:hover{color:#fff}
+nav.main a::after{content:"";position:absolute;bottom:0;right:0;left:0;height:2px;background:var(--sky);transform:scaleX(0);transition:.2s;border-radius:2px}
+nav.main a:hover::after{transform:scaleX(1)}
+.hd .btn{padding:11px 22px;font-size:15px}
+.burger{display:none;background:none;border:1px solid rgba(255,255,255,.25);border-radius:10px;width:44px;height:42px;align-items:center;justify-content:center;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:#fff;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:#fff}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.mnav{display:none;flex-direction:column;gap:2px;padding:8px 0 18px;border-top:1px solid rgba(255,255,255,.08)}
+.mnav a{color:#D7E3F2;padding:11px 4px;font-weight:600;border-bottom:1px solid rgba(255,255,255,.06)}
+.mnav.open{display:flex}
+
+.hero{background:
+  radial-gradient(900px 520px at 88% -12%, #1E4373 0%, rgba(30,67,115,0) 62%),
+  radial-gradient(700px 420px at 8% 108%, #14294a 0%, rgba(20,41,74,0) 65%),
+  linear-gradient(180deg,#0F1D31 0%,#0C1A2E 100%);
+  color:#fff;padding:76px 0 88px;overflow:hidden;position:relative}
+.hero-in{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.4px;color:var(--sky);background:rgba(140,190,255,.12);border:1px solid rgba(140,190,255,.28);padding:7px 15px;border-radius:999px}
+.hero h1{font-size:clamp(28px,3.7vw,46px);line-height:1.3;font-weight:900;margin:22px 0 18px;letter-spacing:-.3px}
+.hero h1 span{color:var(--sky)}
+.hero p.lead{font-size:clamp(15.5px,1.5vw,18.5px);color:#C6D5E8;max-width:560px;font-weight:400}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 26px}
+.hero-chips{display:flex;gap:22px;flex-wrap:wrap;color:#B7C9DF;font-size:14.5px;font-weight:600}
+.hero-chips span{display:flex;align-items:center;gap:7px}
+.hero-chips svg{width:17px;height:17px;color:var(--sky);flex:none}
+.hero-visual{position:relative}
+.browser{border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.16);box-shadow:0 40px 70px -20px rgba(0,0,0,.7);background:#0d1c31}
+.bar{height:38px;background:#152a46;display:flex;align-items:center;gap:7px;padding:0 14px}
+.bar i{width:10px;height:10px;border-radius:50%}
+.bar i:nth-child(1){background:#ff6058}.bar i:nth-child(2){background:#ffbd2e}.bar i:nth-child(3){background:#28c840}
+.bar .url{margin-right:auto;background:#0d1c31;color:#8ea6c4;font-size:11.5px;padding:4px 12px;border-radius:6px;direction:ltr}
+.browser img{width:100%;height:auto}
+.float-card{position:absolute;background:#fff;color:var(--ink);border-radius:14px;padding:12px 16px;box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:13px;font-weight:700;display:flex;align-items:center;gap:10px;max-width:calc(100% - 16px)}
+.float-card .ic{width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex:none}
+.fc-ads{bottom:-18px;right:-14px}
+.fc-ads .ic{background:#E8F1FF;color:var(--blue)}
+.fc-ads b{display:block;font-size:15px}
+.fc-ads small{color:var(--muted);font-weight:600;font-size:12px}
+.fc-speed{top:-16px;left:-10px}
+.fc-speed .ic{background:#E6F7EC;color:#1a9c4b}
+.float-card>div{min-width:0}
+.fc-speed{left:6px;right:auto}
+.fc-speed b{display:block;font-size:15px;line-height:1.5}
+.fc-speed small{display:block;color:var(--muted);font-weight:600;font-size:12px;line-height:1.5}
+
+.stats{background:var(--sky);color:var(--ink)}
+.stats-in{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:26px 0}
+.stat{text-align:center;padding:6px 8px;border-left:1px solid rgba(11,28,50,.12)}
+.stat:first-child{border-left:0}
+.stat b{display:block;font-size:clamp(24px,2.6vw,34px);font-weight:900;line-height:1.2}
+.stat span{font-size:14px;font-weight:700;opacity:.78}
+
+section{padding:82px 0}
+.sec-head{text-align:center;max-width:760px;margin:0 auto 46px}
+.sec-head .tag{color:var(--blue);font-weight:800;font-size:14.5px;letter-spacing:.5px;display:block;margin-bottom:10px}
+.sec-head h2{font-size:clamp(26px,3.2vw,40px);font-weight:900;line-height:1.35;letter-spacing:-.3px}
+.sec-head p{color:var(--muted);font-size:17px;margin-top:14px}
+.bg-light{background:var(--bg)}
+.bg-white{background:#fff}
+
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:.25s}
+.card:hover{box-shadow:0 18px 40px -18px rgba(11,28,50,.25);transform:translateY(-4px);border-color:#D3E1F4}
+.res-num{font-size:clamp(30px,3.4vw,42px);font-weight:900;color:var(--blue);line-height:1.15}
+.res-num small{font-size:15px;font-weight:800;color:var(--ink);margin-right:4px}
+.res-title{font-weight:800;font-size:17.5px;margin:6px 0 14px}
+.res-rows{display:flex;flex-direction:column;gap:9px;border-top:1px dashed var(--line);padding-top:14px}
+.res-rows div{display:flex;justify-content:space-between;font-size:14.5px;color:var(--muted);font-weight:600}
+.res-rows b{color:var(--ink);font-weight:800}
+.note{text-align:center;color:var(--muted);font-size:13.5px;margin-top:26px}
+
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.svc .card{padding:34px}
+.svc h3{font-size:22px;font-weight:900;margin-bottom:6px}
+.svc .sub{color:var(--muted);font-size:15px;margin-bottom:18px}
+.tick{list-style:none;display:flex;flex-direction:column;gap:11px}
+.tick li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;font-weight:600;color:#26374f}
+.tick svg{width:20px;height:20px;color:var(--blue);flex:none;margin-top:3px}
+.svc-ic{width:56px;height:56px;border-radius:16px;background:var(--sky2);color:var(--blue);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.svc-ic svg{width:28px;height:28px}
+
+.pf{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.pf-item{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#fff;transition:.25s}
+.pf-item:hover{box-shadow:0 22px 46px -20px rgba(11,28,50,.3);transform:translateY(-4px)}
+.pf-shot{aspect-ratio:16/10;overflow:hidden;background:#0f1d31}
+.pf-shot img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.pf-body{padding:20px 22px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.pf-body h3{font-size:18.5px;font-weight:900}
+.pf-body p{color:var(--muted);font-size:14px;font-weight:600;margin-top:2px}
+.pf-link{font-size:14px;font-weight:800;color:var(--blue);white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.pf-link svg{width:15px;height:15px}
+
+.process{background:linear-gradient(180deg,#0F1D31,#0B1626);color:#fff}
+.process .sec-head h2{color:#fff}
+.process .sec-head p{color:#B7C9DF}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);border-radius:var(--r);padding:26px 22px}
+.step b.n{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--sky);color:var(--ink);font-size:18px;font-weight:900;margin-bottom:16px}
+.step h4{font-size:17.5px;font-weight:800;margin-bottom:6px}
+.step p{color:#B7C9DF;font-size:14.5px;line-height:1.7}
+
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:640px}
+th,td{padding:16px 20px;text-align:right;font-size:15px;border-bottom:1px solid var(--line)}
+thead th{background:#F2F7FE;font-weight:900;font-size:15.5px}
+thead th:nth-child(2){background:var(--blue);color:#fff}
+tbody tr:last-child td{border-bottom:0}
+tbody td:first-child{font-weight:700;color:#26374f}
+tbody td:nth-child(2){font-weight:800;color:var(--blue);background:#F7FAFF}
+.yes{color:#1a9c4b;font-weight:900}
+.no{color:#C0392B;font-weight:900}
+.mid{color:var(--muted);font-weight:700}
+
+.faq{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 22px;transition:.2s}
+details[open]{border-color:#C9DBF3;box-shadow:0 12px 30px -18px rgba(11,28,50,.25)}
+summary{cursor:pointer;list-style:none;font-weight:800;font-size:16.5px;padding:19px 0;display:flex;align-items:center;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:var(--blue);font-weight:700;line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--muted);font-size:15.5px;padding:0 0 20px;line-height:1.8}
+
+.cta{background:radial-gradient(700px 380px at 80% 0%, #1E4373 0%, rgba(30,67,115,0) 60%),linear-gradient(180deg,#0F1D31,#0B1626);color:#fff;text-align:center}
+.cta h2{font-size:clamp(26px,3.4vw,42px);font-weight:900;line-height:1.35}
+.cta p{color:#B7C9DF;font-size:17px;margin:16px auto 30px;max-width:600px}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.nums{display:flex;gap:34px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.nums a{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:900;color:#fff;direction:ltr}
+.nums svg{width:20px;height:20px;color:var(--sky)}
+.nums small{display:block;font-size:13px;font-weight:600;color:#93AAC6;direction:rtl}
+
+footer{background:#0A1424;color:#93AAC6;padding:56px 0 26px;font-size:14.5px}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.08)}
+.ft h5{color:#fff;font-size:15.5px;font-weight:800;margin-bottom:14px}
+.ft a:hover{color:#fff}
+.ft ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+.ft .logo-chip{width:fit-content;margin-bottom:16px}
+.ft p{line-height:1.9;max-width:330px}
+.copy{padding-top:22px;text-align:center;font-size:13px;color:#6E86A3}
+
+.floaties{position:fixed;left:18px;bottom:20px;display:flex;flex-direction:column;gap:11px;z-index:70}
+.floaties a{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:0 12px 26px rgba(0,0,0,.28);transition:.2s}
+.floaties a:hover{transform:scale(1.07)}
+.floaties svg{width:26px;height:26px}
+.f-wa{background:#25D366}
+.f-tel{background:var(--blue)}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:980px){
+  nav.main{display:none}
+  .hd .btn.desk{display:none}
+  .burger{display:flex}
+  .hero-in{grid-template-columns:1fr;gap:44px}
+  .hero{padding:56px 0 72px}
+  .stats-in{grid-template-columns:repeat(2,1fr);gap:16px 6px}
+  .stat:nth-child(3){border-left:0}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .ft{grid-template-columns:1fr;gap:28px}
+  .fc-ads{right:6px;bottom:-14px}
+  .fc-speed{left:6px}
+}
+@media(max-width:760px){
+  section{padding:58px 0}
+  table{min-width:0}
+  th,td{padding:10px 7px;font-size:12.5px}
+  thead th{font-size:12.5px}
+  .g3,.svc,.pf,.g2{grid-template-columns:1fr}
+  .res-num{font-size:34px}
+  .hero h1{font-size:clamp(28px,7.6vw,38px)}
+  .hero-chips{gap:12px 18px;font-size:13.5px}
+  .nums{gap:18px}
+  .nums a{font-size:17px}
+  .floaties a{width:48px;height:48px}
+  .floaties svg{width:23px;height:23px}
+  .pf-body{flex-direction:column;align-items:flex-start;gap:10px}
+}
+@media(max-width:420px){
+  .g4,.steps{grid-template-columns:1fr}
+}
+
+/* reviews */
+.rv-grid{columns:4;column-gap:18px}
+.rvi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0;overflow:hidden;cursor:zoom-in;transition:.25s;display:block;margin:0 0 18px;break-inside:avoid;width:100%}
+.rvi img{width:100%;height:auto;display:block}
+.rvi:hover{box-shadow:0 16px 34px -18px rgba(11,28,50,.3);transform:translateY(-3px);border-color:#D3E1F4}
+.lb{position:fixed;inset:0;background:rgba(6,14,26,.92);display:none;align-items:center;justify-content:center;z-index:200;padding:24px}
+.lb.open{display:flex}
+.lb img{max-width:min(920px,94vw);max-height:88vh;border-radius:14px;box-shadow:0 30px 70px -20px rgba(0,0,0,.6);cursor:zoom-out}
+.lb-x{position:absolute;top:18px;left:18px;background:rgba(255,255,255,.16);border:0;color:#fff;width:44px;height:44px;border-radius:50%;font-size:24px;line-height:1;cursor:pointer}
+/* articles */
+.art-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.art-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.25s;padding-bottom:18px}
+.art-card img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+.art-card:hover{box-shadow:0 18px 40px -18px rgba(11,28,50,.25);transform:translateY(-4px);border-color:#D3E1F4}
+.art-card .art-tag{color:var(--blue);font-weight:800;font-size:13px;margin:16px 18px 6px}
+.art-card h3{font-size:18px;font-weight:900;line-height:1.5;margin:0 18px 8px}
+.art-card p{color:var(--muted);font-size:14.5px;line-height:1.7;margin:0 18px 12px}
+.art-card .art-more{color:var(--blue);font-weight:800;font-size:14.5px;margin:auto 18px 0}
+@media(max-width:980px){.art-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.art-grid{grid-template-columns:1fr}}
+/* google ads screenshots */
+.ad-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.ad-fig{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:zoom-in;transition:.25s;padding:0;display:block;width:100%;text-align:right;font-family:inherit}
+.ad-fig img{width:100%;height:auto;display:block}
+.ad-fig:hover{box-shadow:0 16px 34px -18px rgba(11,28,50,.3);transform:translateY(-3px);border-color:#D3E1F4}
+.ad-cap{display:flex;flex-wrap:wrap;gap:7px;padding:12px 14px;border-top:1px solid var(--line)}
+.ad-cap span{font-size:12.5px;font-weight:700;color:var(--muted);background:var(--bg);border-radius:999px;padding:4px 10px;white-space:nowrap}
+@media(max-width:760px){.ad-grid{grid-template-columns:1fr}}
+/* ticker */
+.tk-sec{background:var(--navy);color:#fff;padding:56px 0;overflow:hidden}
+.tk-head{text-align:center;margin-bottom:18px}
+.tk-head .tag{color:var(--sky);font-weight:800;font-size:14.5px;letter-spacing:.5px;display:block;margin-bottom:8px}
+.tk-head h2{font-size:clamp(22px,2.6vw,32px);font-weight:900}
+.tk-row{display:flex;overflow:hidden;user-select:none;margin-top:14px;direction:ltr;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.tk-track{display:flex;gap:14px;padding-left:14px;flex:none;width:max-content;animation:tk 55s linear infinite}
+.tk-row.rev .tk-track{animation-direction:reverse;animation-duration:70s}
+.tk-chip{flex:none;background:rgba(140,190,255,.12);border:1px solid rgba(140,190,255,.26);color:#E7F0FB;border-radius:999px;padding:10px 20px;font-weight:700;font-size:15px;white-space:nowrap}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.subh{font-size:clamp(19px,2.2vw,24px);font-weight:900;text-align:center;margin:0 0 18px}
+@media(prefers-reduced-motion:reduce){.tk-track{animation:none}}
+@media(max-width:980px){.rv-grid{columns:2}.tk-sec{padding:46px 0}}
+@media(max-width:560px){.rv-grid{columns:1}.tk-chip{font-size:13.5px;padding:8px 15px}.tk-track{gap:10px;padding-left:10px}}
+
+.page-hero{background:linear-gradient(180deg,#0F1D31,#0C1A2E);color:#fff;padding:54px 0 46px;text-align:center}
+.page-hero .tag{color:var(--sky);font-weight:800;font-size:14.5px;display:block;margin-bottom:8px}
+.page-hero h1{font-size:clamp(24px,3.4vw,40px);font-weight:900;line-height:1.4;max-width:860px;margin:0 auto}
+.page-hero p{color:#C4D4E8;max-width:720px;margin:12px auto 0;font-size:16.5px}
+.post{max-width:780px;margin:0 auto;padding:46px 22px 20px}
+.post-cover{width:100%;height:auto;border-radius:var(--r);margin-bottom:28px;display:block}
+.post article p{font-size:17.5px;line-height:2;margin:0 0 16px;color:#22344c}
+.post article h2{font-size:22px;font-weight:900;margin:30px 0 10px}
+.post article ul{margin:0 0 16px;padding-right:22px}
+.post article li{font-size:17px;line-height:1.95;margin-bottom:6px;color:#22344c}
+.post-cta{text-align:center;margin:34px 0 10px}
+.crumbs{font-size:14px;margin-bottom:18px;color:var(--muted)}
+.crumbs a{color:var(--blue);font-weight:700}
+.more{background:var(--bg);padding:56px 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="hd">
+      <a class="logo-chip" href="index.html" aria-label="ويبورا ويب"><img src="images/logo.png" alt="WEBORA-WEB"></a>
+      <nav class="main">
+        <a href="index.html#services">خدماتنا</a>
+        <a href="index.html#results">نتائج</a>
+        <a href="index.html#work">أعمالنا</a>
+        <a href="index.html#process">طريقة الشغل</a>
+        <a href="index.html#compare">من نحن</a>
+        <a href="blog.html">المدونة</a>
+        <a href="index.html#faq">أسئلة شائعة</a>
+      </nav>
+      <a class="btn btn-primary desk" href="https://wa.me/201289129720?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%85%D9%88%D9%82%D8%B9" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1a11 11 0 0 1-5.9-5.2c-.4-.7-.6-1.3-.6-1.8s.3-1 .6-1.3c.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.4.5c-.1.1-.2.3-.1.5.4.8 1.5 1.9 2.4 2.3.2.1.4.1.5-.1l.5-.6c.1-.2.3-.2.5-.1l1.6.8c.2.1.3.2.3.3s0 .5-.1.8Z"/></svg>
+        تواصل معنا
+      </a>
+      <button class="burger" id="burger" aria-label="القائمة"><span></span></button>
+    </div>
+    <div class="mnav" id="mnav">
+      <a href="index.html#services">خدماتنا</a>
+      <a href="index.html#results">نتائج</a>
+      <a href="index.html#work">أعمالنا</a>
+      <a href="index.html#process">طريقة الشغل</a>
+      <a href="index.html#compare">من نحن</a>
+      <a href="blog.html">المدونة</a>
+        <a href="index.html#faq">أسئلة شائعة</a>
+      <a href="index.html#contact">تواصل معنا</a>
+    </div>
+  </div>
+</header>
+<div class="page-hero"><div class="wrap"><span class="tag">إعلانات جوجل</span><h1>7 أخطاء شائعة في حملات Google Ads وكيف تتجنبها</h1></div></div>
+<div class="post">
+<div class="crumbs"><a href="index.html">الرئيسية</a> / <a href="blog.html">المدونة</a></div>
+<img class="post-cover" src="images/articles/ads-1.jpg" alt="7 أخطاء شائعة في حملات Google Ads وكيف تتجنبها">
+<article><p>كثير من أصحاب الأعمال في السعودية والخليج يبدأ حملة على Google Ads ويصرف ميزانية ثم يقول: الإعلانات ما تجيب نتيجة. في أغلب الحالات السبب أخطاء في الإعداد، مش في الإعلانات نفسها.</p><h2>1. بدون هدف واضح</h2><p>هل تريد مكالمات، رسائل واتساب، طلبات شراء، أو تسجيل بيانات؟ بدون هدف محدد ما تقدر تحكم على الحملة.</p><h2>2. استهداف واسع جداً</h2><p>اختر الدولة والمدن اللي تخدمها فعلاً، ولغة الجمهور، وأوقات عمل مناسبة. إعلان يظهر لناس خارج منطقة خدمتك هو ميزانية ضايعة.</p><h2>3. تجاهل الكلمات السلبية</h2><p>أضف كلمات تمنع ظهور إعلانك لعمليات بحث ما تناسبك (مثل &quot;مجاني&quot; أو &quot;وظائف&quot; لو ما تقدمها). راجع تقرير عبارات البحث بانتظام.</p><h2>4. إرسال الزائر للصفحة الرئيسية</h2><p>الأفضل صفحة هبوط مخصصة للخدمة المعلنة، فيها العرض وطريقة التواصل بوضوح، وتفتح بسرعة على الجوال.</p><h2>5. عدم تتبع النتائج</h2><p>بدون تتبع للمكالمات أو النماذج أو الطلبات، ما تعرف أي كلمة أو إعلان جاب لك عميل فعلاً.</p><h2>6. تغيير كل شيء كل يوم</h2><p>اعطِ الحملة فترة كافية قبل التعديل، وغيّر شيء واحد في كل مرة لتعرف أثره.</p><h2>7. توقع نتيجة مضمونة</h2><p>لا أحد يضمن عدد العملاء أو ترتيب الإعلان. النتائج تختلف حسب المنافسة والعرض والصفحة والميزانية.</p><h2>الخلاصة</h2><p>ابدأ بهدف واضح، استهداف دقيق، صفحة هبوط جيدة، وتتبع كامل. وراجع الحملة بشكل منتظم. لو تحتاج مساعدة في إعداد حملتك، تواصل مع ويبورا ويب.</p></article>
+<div class="post-cta"><a class="btn btn-primary" href="https://wa.me/201289129720" target="_blank" rel="noopener">تواصل مع ويبورا ويب</a></div>
+</div>
+<section class="more"><div class="wrap"><div class="sec-head"><h2>مقالات أخرى</h2></div><div class="art-grid"><a class="art-card" href="article-google-ads-conversion-tracking.html"><img src="images/articles/ads-3.jpg" alt="تتبع التحويلات في Google Ads: كيف تعرف أي إعلان جاب لك عميل؟" loading="lazy"><span class="art-tag">إعلانات جوجل</span><h3>تتبع التحويلات في Google Ads: كيف تعرف أي إعلان جاب لك عميل؟</h3><p>شرح مبسط لتتبع التحويلات في Google Ads: ما هي التحويلات، أمثلة للأعمال في الخليج، وكيف تستخدم البيانات لتحسين الحملة.</p><span class="art-more">اقرأ المقال ←</span></a>
+<a class="art-card" href="article-website-design-importance.html"><img src="images/articles/seo-importance.jpg" alt="أهمية تصميم الموقع الإلكتروني لنشاطك التجاري" loading="lazy"><span class="art-tag">تصميم مواقع</span><h3>أهمية تصميم الموقع الإلكتروني لنشاطك التجاري</h3><p>لماذا يؤثر تصميم موقعك على ثقة العملاء وعدد الطلبات؟ أسباب عملية تهم أصحاب الأعمال في السعودية والخليج.</p><span class="art-more">اقرأ المقال ←</span></a>
+<a class="art-card" href="article-website-design-principles.html"><img src="images/articles/seo-principles.jpg" alt="8 مبادئ لتصميم موقع احترافي يحوّل الزائر إلى عميل" loading="lazy"><span class="art-tag">تصميم مواقع</span><h3>8 مبادئ لتصميم موقع احترافي يحوّل الزائر إلى عميل</h3><p>مبادئ عملية لتصميم موقع واضح وسريع ومناسب للجوال: التسلسل، الألوان، الأزرار، الصور، والمحتوى.</p><span class="art-more">اقرأ المقال ←</span></a></div></div></section><footer>
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <div class="logo-chip"><img src="images/logo.png" alt="WEBORA-WEB"></div>
+        <p>ويبورا ويب — تصميم وتطوير مواقع وإدارة إعلانات جوجل لعملاء في مصر والسعودية وجميع دول الخليج.</p>
+      </div>
+      <div>
+        <h5>روابط سريعة</h5>
+        <ul>
+          <li><a href="index.html#services">خدماتنا</a></li>
+          <li><a href="index.html#work">أعمالنا</a></li>
+          <li><a href="index.html#process">طريقة الشغل</a></li>
+          <li><a href="blog.html">المدونة</a>
+        <a href="index.html#faq">أسئلة شائعة</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>تواصل معنا</h5>
+        <ul>
+          <li><a href="tel:+201289129720" dir="ltr">01289129720</a></li>
+          <li><a href="tel:+201214896270" dir="ltr">01214896270</a></li>
+          <li><a href="https://wa.me/201289129720" target="_blank" rel="noopener">واتساب</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 ويبورا ويب — جميع الحقوق محفوظة.</div>
+  </div>
+</footer>
+<div class="floaties">
+  <a class="f-wa" href="https://wa.me/201289129720?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%85%D9%88%D9%82%D8%B9" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1a11 11 0 0 1-5.9-5.2c-.4-.7-.6-1.3-.6-1.8s.3-1 .6-1.3c.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.4.5c-.1.1-.2.3-.1.5.4.8 1.5 1.9 2.4 2.3.2.1.4.1.5-.1l.5-.6c.1-.2.3-.2.5-.1l1.6.8c.2.1.3.2.3.3s0 .5-.1.8Z"/></svg></a>
+  <a class="f-tel" href="tel:+201289129720" aria-label="اتصال"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></a>
+</div>
+<script>
+document.getElementById('burger').addEventListener('click',function(){document.getElementById('mnav').classList.toggle('open')});
+</script>
+</body>
+</html>
