@@ -277,6 +277,19 @@ footer{background:#0A1424;color:#93AAC6;padding:56px 0 26px;font-size:14.5px}
   .mnav::-webkit-scrollbar{display:none}
   .mnav a{flex:none;padding:7px 14px;border:1px solid rgba(140,190,255,.28);border-radius:999px;background:rgba(140,190,255,.10);font-size:14px;white-space:nowrap}
 }
+/* opening intro */
+.intro{position:fixed;inset:0;z-index:9999;background:radial-gradient(circle at 50% 45%,#16294a,#0A1422 70%);display:flex;align-items:center;justify-content:center;pointer-events:none;animation:introOut .7s ease 1.25s forwards}
+.intro-in{display:flex;flex-direction:column;align-items:center;gap:16px;animation:introLogo 1.2s cubic-bezier(.2,.7,.2,1) both}
+.intro-logo{background:#fff;border-radius:18px;padding:10px 16px;box-shadow:0 20px 60px rgba(140,190,255,.25)}
+.intro-logo img{height:56px;display:block}
+.intro-line{width:0;height:2px;background:linear-gradient(90deg,transparent,#8CBEFF,transparent);animation:introLine 1s ease .25s forwards}
+@keyframes introLogo{0%{opacity:0;transform:translateY(14px) scale(.92)}45%{opacity:1;transform:none}100%{opacity:1;transform:none}}
+@keyframes introLine{to{width:180px}}
+@keyframes introOut{to{opacity:0;visibility:hidden}}
+.hero .eyebrow,.hero h1,.hero .lead,.hero-cta,.hero-chips,.hero-visual{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.hero .eyebrow{animation-delay:1.3s}.hero h1{animation-delay:1.42s}.hero .lead{animation-delay:1.55s}.hero-cta{animation-delay:1.68s}.hero-chips{animation-delay:1.8s}.hero-visual{animation-delay:1.6s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.intro{display:none}.hero *{animation:none!important}.hero .eyebrow,.hero h1,.hero .lead,.hero-cta,.hero-chips,.hero-visual{animation:none}}
 
 .page-hero{background:linear-gradient(180deg,#0F1D31,#0C1A2E);color:#fff;padding:54px 0 46px;text-align:center}
 .page-hero .tag{color:var(--sky);font-weight:800;font-size:14.5px;display:block;margin-bottom:8px}
@@ -291,6 +304,10 @@ footer{background:#0A1424;color:#93AAC6;padding:56px 0 26px;font-size:14.5px}
 .post-cta{text-align:center;margin:34px 0 10px}
 .crumbs{font-size:14px;margin-bottom:18px;color:var(--muted)}
 .crumbs a{color:var(--blue);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:30px}
+.chips button{font:inherit;font-weight:700;font-size:15px;padding:9px 20px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--navy);cursor:pointer}
+.chips button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.art-card img{background:#E8F0FA}
 .more{background:var(--bg);padding:56px 0}
 </style>
 </head>
@@ -333,9 +350,9 @@ footer{background:#0A1424;color:#93AAC6;padding:56px 0 26px;font-size:14.5px}
 <article><p>أول ما يبحث العميل عنك في جوجل، غالباً يفتح موقعك قبل ما يتصل. وخلال ثواني يحكم: هل هذه شركة جادة أم لا؟ لهذا تصميم الموقع جزء من نشاطك التجاري وليس مجرد شكل.</p><h2>1. الانطباع الأول وبناء الثقة</h2><p>تصميم مرتب، شعار واضح، ومعلومات تواصل ظاهرة تعطي إحساساً بالجدية. موقع قديم أو مزدحم يخلّي العميل يتردد.</p><h2>2. سهولة الاستخدام على الجوال</h2><p>أغلب الزوار في الخليج يدخلون من الجوال. إذا كانت الأزرار صغيرة أو الصفحة بطيئة، يخرج الزائر بدون ما يتواصل.</p><h2>3. وضوح العرض</h2><p>هل يفهم الزائر ماذا تقدم ولمن ومن أين يطلب؟ التصميم الجيد يرتب الرسالة بحيث تصل بسرعة.</p><h2>4. تأثيره على نتائج الإعلانات</h2><p>لو تدفع على إعلانات Google وصفحتك ضعيفة، ستدفع على نقرات لا تتحول لطلبات. الصفحة المنظمة تساعد على الاستفادة من نفس الميزانية.</p><h2>5. علاقة التصميم بمحركات البحث</h2><p>جوجل لا يكافئ الشكل الجميل بحد ذاته، لكن سرعة الصفحة، ووضوح العناوين، وملاءمتها للجوال كلها تساعد الزائر والزاحف معاً. لا أحد يضمن ترتيباً معيناً.</p><h2>6. اتساق الهوية</h2><p>نفس الألوان والخطوط والنبرة في الموقع وحسابات التواصل يجعل نشاطك أسهل تذكراً.</p><h2>الخلاصة</h2><p>تصميم الموقع يؤثر على الثقة والاستخدام ونتائج التسويق. استثمر فيه بما يناسب ميزانيتك وهدفك. تحتاج موقعاً يخدم نشاطك؟ تواصل مع ويبورا ويب.</p></article>
 <div class="post-cta"><a class="btn btn-primary" href="https://wa.me/201289129720" target="_blank" rel="noopener">تواصل مع ويبورا ويب</a></div>
 </div>
-<section class="more"><div class="wrap"><div class="sec-head"><h2>مقالات أخرى</h2></div><div class="art-grid"><a class="art-card" href="article-google-ads-mistakes.html"><img src="images/articles/ads-1.jpg" alt="7 أخطاء شائعة في حملات Google Ads وكيف تتجنبها" loading="lazy"><span class="art-tag">إعلانات جوجل</span><h3>7 أخطاء شائعة في حملات Google Ads وكيف تتجنبها</h3><p>أخطاء متكررة تُضيّع ميزانية إعلاناتك على Google: استهداف واسع، كلمات سلبية، صفحة هبوط ضعيفة، تتبع ناقص، وغيرها.</p><span class="art-more">اقرأ المقال ←</span></a>
-<a class="art-card" href="article-google-ads-conversion-tracking.html"><img src="images/articles/ads-3.jpg" alt="تتبع التحويلات في Google Ads: كيف تعرف أي إعلان جاب لك عميل؟" loading="lazy"><span class="art-tag">إعلانات جوجل</span><h3>تتبع التحويلات في Google Ads: كيف تعرف أي إعلان جاب لك عميل؟</h3><p>شرح مبسط لتتبع التحويلات في Google Ads: ما هي التحويلات، أمثلة للأعمال في الخليج، وكيف تستخدم البيانات لتحسين الحملة.</p><span class="art-more">اقرأ المقال ←</span></a>
-<a class="art-card" href="article-website-design-principles.html"><img src="images/articles/seo-principles.jpg" alt="8 مبادئ لتصميم موقع احترافي يحوّل الزائر إلى عميل" loading="lazy"><span class="art-tag">تصميم مواقع</span><h3>8 مبادئ لتصميم موقع احترافي يحوّل الزائر إلى عميل</h3><p>مبادئ عملية لتصميم موقع واضح وسريع ومناسب للجوال: التسلسل، الألوان، الأزرار، الصور، والمحتوى.</p><span class="art-more">اقرأ المقال ←</span></a></div></div></section><footer>
+<section class="more"><div class="wrap"><div class="sec-head"><h2>مقالات أخرى</h2></div><div class="art-grid"><a class="art-card" data-cat="تصميم مواقع" href="article-website-design-principles.html"><img src="images/articles/seo-principles.jpg" alt="8 مبادئ لتصميم موقع احترافي يحوّل الزائر إلى عميل" loading="lazy"><span class="art-tag">تصميم مواقع</span><h3>8 مبادئ لتصميم موقع احترافي يحوّل الزائر إلى عميل</h3><p>مبادئ عملية لتصميم موقع واضح وسريع ومناسب للجوال: التسلسل، الألوان، الأزرار، الصور، والمحتوى.</p><span class="art-more">اقرأ المقال ←</span></a>
+<a class="art-card" data-cat="تصميم مواقع" href="article-responsive-design.html"><img src="images/articles/responsive.jpg" alt="لماذا يجب أن يعمل موقعك بكفاءة على الهاتف قبل أي شيء آخر؟" loading="lazy"><span class="art-tag">تصميم مواقع</span><h3>لماذا يجب أن يعمل موقعك بكفاءة على الهاتف قبل أي شيء آخر؟</h3><p>معظم زوار المواقع اليوم يتصفحون من الهاتف. تعرّف على التصميم المتجاوب ومعايير سرعة الصفحة التي توصي بها جوجل، وكيف تختبر موقعك بنفسك.</p><span class="art-more">اقرأ المقال ←</span></a>
+<a class="art-card" data-cat="تصميم مواقع" href="article-landing-pages.html"><img src="images/articles/landing.jpg" alt="صفحة الهبوط: متى تكفي وكيف تصممها لتجيب نتائج؟" loading="lazy"><span class="art-tag">تصميم مواقع</span><h3>صفحة الهبوط: متى تكفي وكيف تصممها لتجيب نتائج؟</h3><p>الفرق بين صفحة الهبوط والموقع الكامل، ومتى تكفي صفحة واحدة، وعناصر صفحة الهبوط التي تحوّل الزائر إلى عميل.</p><span class="art-more">اقرأ المقال ←</span></a></div></div></section><footer>
   <div class="wrap">
     <div class="ft">
       <div>
@@ -364,7 +381,9 @@ footer{background:#0A1424;color:#93AAC6;padding:56px 0 26px;font-size:14.5px}
     <div class="copy">© 2026 ويبورا ويب — جميع الحقوق محفوظة.</div>
   </div>
 <div style="text-align:center;padding:16px 16px 0;color:#D7E3F2;font-size:15px;font-weight:600;border-top:1px solid rgba(255,255,255,.08)">Webora Web بنخدم مصر والسعودية وجميع دول الخليج</div>
-<div style="text-align:center;padding:14px 16px 20px;color:#8CBEFF;font-size:14px;font-weight:600;">تم التصميم بواسطة Webora Web</div>
+<div style="text-align:center;padding:12px 16px 0"><a href="https://www.facebook.com/share/18yncckHvt/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;color:#8CBEFF;font-weight:700;font-size:15px"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8S15.6 3.5 14.3 3.5c-2.7 0-4.3 1.600-4.300 4.500v2.500H7.200v3.300H10V22h3.500Z"/></svg> صفحتنا على فيسبوك</a></div>
+
+<div style="text-align:center;padding:14px 16px 20px;color:#8CBEFF;font-size:14px;font-weight:600;">تم التصميم بواسطة webora-web</div>
 </footer>
 <div class="floaties">
   <a class="f-wa" href="https://wa.me/201289129720?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%85%D9%88%D9%82%D8%B9" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1a11 11 0 0 1-5.9-5.2c-.4-.7-.6-1.3-.6-1.8s.3-1 .6-1.3c.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.4.5c-.1.1-.2.3-.1.5.4.8 1.5 1.9 2.4 2.3.2.1.4.1.5-.1l.5-.6c.1-.2.3-.2.5-.1l1.6.8c.2.1.3.2.3.3s0 .5-.1.8Z"/></svg></a>
